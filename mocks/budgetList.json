@@ -1,0 +1,47 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "dates": {
+        "payout": "2025-08-29",
+        "cutoff": {
+          "start": "2025-08-11",
+          "end": "2025-08-25"
+        }
+      },
+      "hours": 80,
+      "amounts": {
+        "gross": 51545.6,
+        "deductions": 5584,
+        "expenses": 38500,
+        "net": 7461.6
+      },
+      "expenseItems": [
+        {
+          "id": 1,
+          "description": "Groceries",
+          "amount": 10000,
+          "isCompleted": false
+        },
+        {
+          "id": 2,
+          "description": "Rent",
+          "amount": 20000,
+          "isCompleted": true
+        },
+        {
+          "id": 3,
+          "description": "Dennis' onsite",
+          "amount": 6000,
+          "isCompleted": true
+        },
+        {
+          "id": 4,
+          "description": "BillEase",
+          "amount": 2500,
+          "isCompleted": true
+        }
+      ]
+    }
+  ]
+}
